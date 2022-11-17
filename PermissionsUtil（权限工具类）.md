@@ -31,7 +31,7 @@
 #### 多个权限
 ```
 	permissionsUtil.requestPermissions(
-            Manifest.permission.XXXX
+            Manifest.permission.XXXX,
             Manifest.permission.XXXX
         )
 ```
