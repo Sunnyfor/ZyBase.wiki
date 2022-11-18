@@ -12,11 +12,11 @@
 ```
     val permissionsUtil = PermissionsUtil(object:PermissionsUtil.PermissionResult{
         override fun onPermissionSuccess(permissions: List<String>) {
-            LogUtil.i("成功获取权限啦:$it")       
+            LogUtil.i("成功获取权限啦")       
         }
 
         override fun onPermissionFailed(permissions: List<String>) {
-            LogUtil.i("获取权限失败啦:$it") 
+            LogUtil.i("获取权限失败啦") 
         }
         })
 ```
