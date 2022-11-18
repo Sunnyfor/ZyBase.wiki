@@ -2,23 +2,23 @@
 ## 构造
 ``` 
 class PermissionsUtil(
-private var permissionResult: PermissionResult,
-private var dialog: BasePermissionsDialog? = null
+      private var permissionResult: PermissionResult,
+      private var dialog: BasePermissionsDialog? = null
 )
 ```
 ## 使用方法
 
 ### 1、创建对象
 ```
-    val permissionsUtil = PermissionsUtil(object:PermissionsUtil.PermissionResult{
-        override fun onPermissionSuccess(permissions: List<String>) {
+val permissionsUtil = PermissionsUtil(object:PermissionsUtil.PermissionResult{
+    override fun onPermissionSuccess(permissions: List<String>){
             LogUtil.i("成功获取权限啦")       
-        }
+    }
 
-        override fun onPermissionFailed(permissions: List<String>) {
+    override fun onPermissionFailed(permissions: List<String>) {
             LogUtil.i("获取权限失败啦") 
-        }
-        })
+    }
+})
 ```
 ### 2、请求权限
 
