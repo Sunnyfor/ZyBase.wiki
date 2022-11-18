@@ -59,5 +59,5 @@ dialog = object : BasePermissionsDialog(context) {
             override fun getTitleTextView(): TextView {
                 return getView(R.id.xxxx)
             }
-        }
+      }
 ```
