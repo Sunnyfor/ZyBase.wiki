@@ -24,16 +24,16 @@ val permissionsUtil = PermissionsUtil(object:PermissionsUtil.PermissionResult{
 
 #### 单个权限
 ```
-	permissionsUtil.requestPermissions(
-            Manifest.permission.XXXX
-        )
+permissionsUtil.requestPermissions(
+      Manifest.permission.XXXX
+)
 ```
 #### 多个权限
 ```
-	permissionsUtil.requestPermissions(
-            Manifest.permission.XXXX,
-            Manifest.permission.XXXX
-        )
+permissionsUtil.requestPermissions(
+      Manifest.permission.XXXX,
+      Manifest.permission.XXXX
+)
 ```
 
 
