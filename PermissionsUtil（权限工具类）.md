@@ -1,10 +1,10 @@
 # PermissionsUtil（权限工具类）
 ## 构造
 ``` 
-   class PermissionsUtil(
-    	 private var permissionResult: PermissionResult,
-         private var dialog: BasePermissionsDialog? = null
-	)
+class PermissionsUtil(
+private var permissionResult: PermissionResult,
+private var dialog: BasePermissionsDialog? = null
+)
 ```
 ## 使用方法
 
