@@ -40,9 +40,9 @@ permissionsUtil.requestPermissions(
 ### 3、工具类内置的默认的（获取权限失败后的）提示Diaolog 可以通过继承  BasePermissionsDialog 自定义样式并通过PermissionsUtil的构造方法传递Dialog对象
 
 ```
-    dialog = object : BasePermissionsDialog(context) {
+dialog = object : BasePermissionsDialog(context) {
 
-            override fun initLayout() = R.layout.xxxx
+      override fun initLayout() = R.layout.xxxx
 
             override fun getPositiveTextView(): TextView {
                 return getView(R.id.xxxx)
