@@ -33,7 +33,7 @@ dialog.setContentSpannable = XXX
 dialog.setCancelText = "XXX"
 ```
 
-设置左右边内容文字
+设置右边内容文字
 ```
 dialog.setConfirmText = "XXX"
 ```
